@@ -306,6 +306,9 @@ form {
   padding-bottom: 15px;
   font-size: small;
 }
+#center ul ul {
+  padding-bottom: 0;
+}
 #center li {
   list-style-type: disc;
 }
@@ -425,6 +428,9 @@ form {
   background: inherit;
   padding-top: 10px;
   padding-bottom: 0px;
+}
+#right_side .lcontent ul ul {
+  padding: 0 0 0 20px;
 }
 #right_side .lcontent li {
   list-style: square;
